@@ -1,0 +1,2 @@
+# aixtech-crypto-trading-system-v174-enhanced
+v174 enhanced paper-only crypto trading info system: multi-factor adaptive strategies per asset class with refined indicators (Hull MA proxy, Fisher Transform, enhanced entropy anomaly, better regime &amp; multi-horizon), advanced anomaly detection, strengthened zero-trust cyber/data security architecture. Research only. Builds on v173 &amp; zeekiankok92.
